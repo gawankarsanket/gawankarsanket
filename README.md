@@ -1,109 +1,96 @@
 # Hi, I'm Sanket Gawankar 👋
 
-AI Automation Enthusiast | Communication Platforms Specialist | Gen AI practitioner
+### Unified Communications & AI Automation Specialist | Zoom | Cisco | Python | n8n | GenAI
 
-With over **14 years of experience in enterprise communication platforms**, I specialize in **Zoom, Cisco Collaboration solutions, and global communication service operations**.
+With over **15+ years of experience in enterprise Unified Communications and collaboration platforms**, I specialize in Zoom, Cisco Collaboration, and global communication service operations.
 
-Currently expanding my expertise in **Artificial Intelligence, Machine Learning, and workflow automation** to build intelligent solutions for modern communication platforms.
+I build practical solutions that combine **enterprise communication platforms, Python automation, REST APIs, AI agents, and workflow orchestration** to simplify operations, improve efficiency, and deliver actionable insights.
 
----
-
-## 🚀 Current Focus
-
-• AI Automation for Communication Platforms
-• RAG based AI Assistants
-• Machine Learning for analytics and prediction
-• Workflow automation using **n8n**
-• Integrating **AI with enterprise collaboration systems**
+My focus is on bridging traditional enterprise IT operations with modern AI-powered automation.
 
 ---
 
-## 🤖 AI & Automation Projects
+## 🚀 What I Work On
 
-### Zoom AI Automation
-
-**zoom-ai-analytics**
-Python EDA and ML analytics package for analyzing Zoom AI Companion data, designed to integrate with **n8n automation workflows**.
-
----
-
-### AI Chatbots
-
-**zoom-rag-chatbot**
-LangChain based RAG chatbot for querying Zoom meeting data using vector search and LLM-based responses.
+- **Enterprise Automation:** Automating communication platform administration and repetitive IT operations.
+- **AI-Powered Assistants:** Building intelligent assistants using LLMs, LangChain and RAG architectures.
+- **Workflow Automation:** Designing AI-enabled workflows and integrations using n8n.
+- **Data Analytics & ML:** Applying Python, EDA and machine learning to operational datasets.
+- **API Integrations:** Connecting enterprise platforms with automation tools and AI services.
 
 ---
 
-## 📊 Machine Learning Projects
+## 🤖 Featured Projects
 
-**ml-network-intrusion-detection**
-Machine learning model to detect network intrusion attacks using classification algorithms.
+### 1. Zoom & Enterprise Automation
 
-**ml-recommendation-system**
-Collaborative filtering based recommendation system implemented using Python.
+| Project | Description |
+|---|---|
+| [zoom-ops-copilot](https://github.com/gawankarsanket/zoom-ops-copilot) | AI-powered Zoom administration assistant built with Python, OpenAI, Zoom APIs and Streamlit. |
+| [n8n-ops-manager-ai-assistant](https://github.com/gawankarsanket/n8n-ops-manager-ai-assistant) | AI-powered Ops Manager assistant using n8n, Supabase and AI agents to analyze incidents and provide decision-ready insights. |
+| [n8n-zoom-documentation-lifecycle](https://github.com/gawankarsanket/n8n-zoom-documentation-lifecycle) | Status-driven documentation automation with AI-generated drafts and review/approval workflows. |
 
-**ml-sentiment-analysis**
-Sentiment analysis model for text classification using NLP techniques.
+### 2. AI, RAG & Intelligent Analytics
 
-**ml-face-detection**
-Computer vision based face detection system.
-
-**ml-titanic-streamlit-app**
-Streamlit web application predicting Titanic survival using machine learning.
-
----
-
-## ⚙️ Automation Journey (n8n)
-
-Currently exploring **workflow automation and AI agents using n8n**.
-
-Upcoming projects will include:
-
-• AI powered voice agents
-• Automated meeting insights
-• AI assistants for communication platforms
-• Workflow automation integrating AI services and APIs
-
-These projects will combine **AI + automation + communication platforms**.
+| Project | Description |
+|---|---|
+| [zoom-rag-chatbot](https://github.com/gawankarsanket/zoom-rag-chatbot) | LangChain-based RAG chatbot for querying Zoom meeting data using vector search and LLM-powered responses. |
+| [zoom-ai-analytics](https://github.com/gawankarsanket/zoom-ai-analytics) | Python-based EDA and ML analytics package for Zoom AI Companion data, designed for n8n workflow integration. |
+| [n8n_ai_payment_collection_system](https://github.com/gawankarsanket/n8n_ai_payment_collection_system) | AI-powered payment collection workflow using n8n and Voice AI (VAPI) for invoice follow-ups and escalation. |
 
 ---
 
-## 🧰 Tech Stack
+## 📊 Machine Learning & Python Projects
 
-### Languages
+Exploring practical applications of machine learning, data analytics and NLP through hands-on projects.
 
-Python
-
-### Machine Learning
-
-Scikit-learn
-Pandas
-NumPy
-
-### AI / LLM
-
-LangChain
-RAG
-Vector Databases
-
-### Automation
-
-n8n
-API Integrations
-
-### Communication Platforms
-
-Zoom
-Cisco Collaboration
+- **ml-network-intrusion-detection** – Network intrusion detection using classification algorithms.
+- **ml-recommendation-system** – Collaborative filtering-based recommendation system.
+- **ml-sentiment-analysis** – NLP-based sentiment classification.
+- **ml-face-detection** – Computer vision-based face detection.
+- **ml-titanic-streamlit-app** – Interactive machine learning application for survival prediction.
 
 ---
 
-## 🎯 Vision
+## 🧰 Technology Stack
 
-To build **AI powered automation systems for enterprise communication platforms**, enabling intelligent workflows, automation, and insights across collaboration environments.
+**Programming & Data**
+- Python, SQL
+- Pandas, NumPy
+- Scikit-learn
+
+**AI & Generative AI**
+- OpenAI APIs, LLMs
+- LangChain, RAG
+- Vector Search, AI Agents
+
+**Workflow & Automation**
+- n8n
+- REST API Integrations
+- Google Apps Script
+
+**Enterprise Collaboration**
+- Zoom, Zoom Phone
+- Cisco Collaboration
+- SIP, VoIP, Unified Communications
+
+**Development & Integration**
+- Git, GitHub
+- Streamlit
+- Supabase
 
 ---
 
-## 📫 Connect With Me
+## 🎯 My Vision
 
-GitHub: https://github.com/gawankarsanket
+To build intelligent automation solutions that connect enterprise communication platforms with AI and modern workflow technologies.
+
+I believe the next generation of enterprise operations will combine **domain expertise, automation, data intelligence and AI** to make IT services smarter and more efficient.
+
+---
+
+## 📫 Let's Connect
+
+- **GitHub:** [gawankarsanket](https://github.com/gawankarsanket)
+- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/)
+
